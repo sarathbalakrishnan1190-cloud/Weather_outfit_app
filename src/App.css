@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #c3ecff, #f9f9ff);
+  font-family: "Segoe UI", sans-serif;
+}
+
+
+/* Container centered */
+.container {
+  max-width: 500px;
+  margin: 50px auto;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8; /* light background */
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+  color: #333; /* main text color */
+}
+
+/* Search input and button */
+.search input {
+  padding: 10px;
+  font-size: 16px;
+  width: 70%;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.search button {
+  padding: 10px 20px;
+  font-size: 16px;
+  margin-left: 10px;
+  cursor: pointer;
+  background-color: #007bff;
+  color: #fff; /* button text white */
+  border: none;
+  border-radius: 8px;
+}
+
+/* Error messages */
+.error {
+  color: red;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* Weather info */
+.weather-info h2 {
+  font-size: 28px;
+  margin: 15px 0 5px 0;
+  color: #222; /* dark color for visibility */
+}
+
+.weather-info p {
+  font-size: 20px;
+  color: #555; /* visible color */
+}
+
+/* Outfit cards */
+.outfits {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+.card {
+  background-color: #fff;
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: 0px 3px 6px rgba(0,0,0,0.2);
+  font-size: 20px;
+  color: #333; /* card text color */
+  opacity: 0; /* start hidden for GSAP animation */
+  transform: translateY(40px);
+}
